@@ -1,0 +1,38 @@
+.mensagem{
+    flex-direction: column;
+}
+.mensagem p{
+    color: #f8eef8;
+    letter-spacing: 2px;
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: bold;
+    text-transform: capitalize;
+    text-shadow:  #322238;
+}
+.mesagem{
+    flex-direction: column;
+}
+.mesagem p{
+    color: #814f81;
+    letter-spacing: 2px;
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: bold;
+    text-transform: capitalize;
+    text-shadow:  #322238;
+}
+.dpl{
+    display: flex;
+    flex-direction: row;
+        justify-content: space-between;
+    align-items: center;
+}
+.dpl img{
+    width: 30px;
+}
+.des p{
+    gap: 10px;
+}
+.conteiner h1{
+    font-size: 18px;
+    padding: 4px 10px;
+}

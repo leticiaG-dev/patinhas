@@ -1,0 +1,96 @@
+.material{
+    position: relative;
+    display: flex;
+    background: rgb(223, 199, 227);
+    padding: 10px 13px;
+    box-shadow: 2px 2px 5px 5px rgb(0, 0, 0, 0.15);
+    width: 44%;
+    height: 730px;
+    margin: 1%;
+    flex-wrap: wrap;
+    align-items: stretch;
+    flex-direction: column;
+    border-radius: 16px;
+    
+}
+.cnt{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin: 10px;
+    flex-wrap: wrap;
+}
+.ft-titulo{
+    display: flex;
+    width: 30px;
+    height: 30px;
+}
+.material h1{
+    margin-left: 40px;
+    display: flex;
+    font-family: "Alfa Slab One", serif;
+    width: 500px;
+    font-size: 20px;
+    font-style: normal;;
+    color: rgba(171, 119, 164, 0.989);
+    letter-spacing: 3px;
+    margin-top: -30px;
+ 
+}
+.material p{
+    display: flex;
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 15px;
+    color: #5d3352;
+    margin-top: -10px;
+    letter-spacing: 1px;
+    line-height: 18px;
+}
+.material h3{
+    display: flex;
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 18px;
+    color: #69375c;
+    margin-top: -5px;
+}
+ .material b{
+    display: flex;
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 18px;
+    color: #503047;
+    margin-top: -5px;
+}
+.duplas{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+}
+.duplas p {
+        margin-top: 5px;
+    margin-left: 10px;
+}
+.dois{
+   height: 500px;
+}
+.tabela{
+    display: flex;
+    flex-direction: row;
+    gap: 3px;
+}
+.tres{
+    height: 790px;
+}
+.seg-colu{
+    margin-top: 15px;
+    width: 200%;
+}
+.pri-colu{
+    display: flex;
+    margin-left: 5px;
+}
+.quatro{
+    height: 590px;
+}
+.cinco{
+    height: 420px;
+}

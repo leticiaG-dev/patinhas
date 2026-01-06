@@ -1,0 +1,465 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Comfortaa:wght@300..700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+body{
+    font-size: 100%;
+    margin: 0%;
+    background-color: rgba(236, 236, 236, 0.644);
+}
+
+.capa{
+    background-color:  #65455ede;
+    height: 100vh;
+    position: relative;
+    z-index: 9;
+}
+.conteudo{
+    flex-direction: column;
+    background: #f8eaf7;
+    width: 420px;
+    padding: 20px 50px;
+    height: 200px;
+    box-shadow: 2px 2px 5px 5px rgb(0,0,0,0.15);
+    border-radius: 20px;
+    display:flex;
+    z-index: 10;
+    position: absolute;
+    top: 25%;
+    left: 28%;
+}
+.fundo-off .conteudo{
+    opacity: 0;
+    z-index: 0;
+}
+.fundo-off .capa{
+    opacity: 0;
+    z-index: 0;
+}
+.conteudo h1{
+    text-align: center;
+    color: #704F7F;
+    margin: 10px 0px 10px;
+    font-size: 35px;
+    font-family: "Alfa Slab One", serif;
+}
+.conteudo a{
+    display: flex;
+    text-align:justify;
+    font-size: 15px;
+    color: #704F7F;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 10px;
+}
+.botoes{
+    margin-top: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    margin-left: 90px;
+    gap: 38px;
+    align-items: center;
+}
+.botoes button:hover{
+    background-color: #5e3455de ;
+    color: #ffffffde;
+}
+.botoes button{
+    height: 44px;
+    width: 100px;
+    background-color: transparent ;
+    color: #5e3455de;
+    border: solid  #5e3455de;
+    border-radius: 46px;
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 17px;
+}
+.fundo-off{
+    background-color: #5e3455de;
+}
+.fundo{
+    background-color: #5e3455de;
+}
+.popup{
+    justify-content: center;
+    position: absolute;
+    top: 25%;
+    left: 29%;
+    display: flex;
+    background: #f8eaf7;
+    width: 420px;
+    padding: 20px 30px;
+    box-shadow: 2px 2px 5px 5px rgb(0,0,0,0.15);
+    border-radius: 20px;
+}
+
+.popup .form h2{
+    text-align: center;
+    color: #704F7F;
+    margin: 10px 0px 10px;
+    font-size: 25px;
+    font-family: "Alfa Slab One", serif;
+}
+.popup .form p{
+    text-align: center;
+    color: #6e3d63;
+    margin: 5px 1px 0px 30px;
+    font-size: 15px;
+    font-family: "Josefin Sans", sans-serif;
+}
+.popup .form .form-item{
+    margin: 15px 0px;
+}
+.popup .form .form-item input[type="email"],
+.popup .form .form-item input[type="password"]{
+    margin-top: 5px;
+    display: block;
+    width: 320px;
+    padding: 10px;
+    outline: none;
+    border: 1px solid #aaa;
+    border-radius: 10px;
+}
+.popup .form .form-item input[type="email"]:hover,
+.popup .form .form-item input[type="password"]:hover{
+    background-color: #cdd2ec;
+}
+.popup .form .form-item button{
+    width: 100%;
+    height: 40px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background:#704F7F;
+    color: #eee;
+    border-radius: 14px;
+    cursor: pointer;
+}
+.popup .form .form-item button:hover{
+    background: #804d74;
+}
+.popup .form .form-item-a{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    margin-bottom: 20px;
+}
+.popup .form .form-item-a a {
+    display: flex;
+    text-align:justify;
+    font-size: 15px;
+    color: #704F7F;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.popup .form .form-item-a:hover {
+    color: #af70cd;
+}
+
+.navegador{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 200px;
+    align-items: center;
+    background-color: rgb(144, 77, 154);
+    box-shadow: 2px 2px rgb(217, 154, 224);
+    width: 100%;
+    height: 70px;
+    padding: 2px;
+   
+
+}
+.navegador a{
+    text-decoration: none;
+}
+.navegador-inicio{
+    width: 150px;
+    height: 68px;
+    margin-left: 20px;
+}
+.navegador-menu{
+    display: flex;
+    flex-direction: row;
+    gap: 23px;
+    align-items: center;
+    position: relative;
+}
+.navegador-pesquisar{
+    color: aliceblue;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+}
+.botao-pesquisar:hover{
+    background-color: rgb(109, 60, 96);
+}
+.navegador-opcao{
+    color:aliceblue;
+    font-family: "Josefin Sans", sans-serif;
+}
+
+#btn-entrar{
+    border-radius: 50px;
+    background-color: rgb(170, 121, 168) ;
+    color: #eee;
+    border: none;
+    box-shadow: 2px 2px #46223e;
+    padding: 8px;
+    width: 80px;
+    transition: background-color 0.5s;
+}
+#btn-entrar:hover{
+    background: #6e4966;
+}
+
+.botao-pesquisa{
+    border-radius: 20px;
+    transition: background-color 0.5s;
+}
+.botao-pesquisa:hover{
+     background-color: #cdd2ec;
+}
+.botao-pesquisar{
+    border-radius: 50px;
+    background-color: rgb(170, 121, 168) ;
+    transition: background-color 0.5s;
+}
+.corpo{
+    margin: 3%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: nowrap;
+    flex-grow: 2;
+
+}
+.corpo-titulo{
+    margin-top: -50;
+    font-family: "Alfa Slab One", serif;
+    font-weight: 400;
+    font-size: 40px;
+    font-style: normal;;
+    color: rgba(99, 60, 107, 0.989);
+}
+.corpo-texto{
+    margin-top: -30px;
+    color: 102,rgb(146, 105, 105);
+    width: 550px;
+    height: 60px;
+    font-family: "Josefin Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 18px;
+}
+.corpo-imagem{
+    margin-top: -20px;
+    margin-left: -20;
+   
+}
+.corpo-subtitulo{
+    font-family: "Josefin Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 18px;
+    align-items: center;
+}
+.corpo-botao{
+    background-color: rgb(141, 98, 160);
+    text-align: center;
+    width: 200px;
+    height: 40px;
+    border-radius: 20px;
+    color: aliceblue;
+    border: inset 3px  rgb(173, 119, 210);
+    justify-content: space-between;
+    transition: background-color 0.5s;
+}
+.corpo-botao:hover{
+    background-color: rgb(75, 22, 73);
+}
+
+.corpo-carrosel{
+    margin-top: 60px;
+    margin-left: 5%;
+    background-color: rgb(167, 112, 175);
+    align-self: center;
+    height: 100px;
+    width: 85%;
+    border-radius: 30px;
+}
+.carrosel-titulo{
+    font-family: "Alfa Slab One", serif;
+    font-size: 40px;
+    color: rgb(250, 241, 251);
+    letter-spacing: 3px;
+}
+.rodape{
+    padding: 10px;
+    margin-top: 20px;
+    background-color: rgb(132, 82, 140);
+}
+
+.titulo{
+    display: flex;
+    margin: 2%;
+
+}
+.titulo h1{
+    margin-left: 10px;
+    display: flex;
+    font-family: "Alfa Slab One", serif;
+    width: 300px;
+    font-size: 40px;
+    font-style: normal;;
+    color: rgba(99, 60, 107, 0.989);
+}
+.text{
+    display: flex;
+    flex-direction: column;
+    text-align: justify;
+    width: 570px;
+
+    align-items: center;
+}
+.text p {
+    display: flex;
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 18px;
+    color: #6e3d63;
+}
+.p1{
+    margin-top: 40px;
+}
+.p2{
+    margin-top: -10px;
+}
+
+.titulo img{
+    display: flex;
+    margin-left: 20px;
+    border-radius: 50px;
+}
+
+.ongs{
+    background-color: #885585;
+    padding: 1%;
+}
+
+.ongs p{
+    font-family: "Alfa Slab One", serif;
+    font-size: 15px;
+    text-align: center;
+    align-self: center;
+    color: rgba(249, 246, 249, 0.989);
+}
+.anuncio{
+    background-color: #feeaf8;
+    padding: 3px 13px;
+    box-shadow: 2px 2px 5px 5px rgb(0, 0, 0, 0.15);
+    border-radius: 10px;
+    width: 98%;
+    flex-direction: column;
+    display: flex;
+}
+.anuncio h1{
+    font-family: "Alfa Slab One", serif;
+    font-weight: 400;
+    margin-left: -20px;
+    margin-top: -20px;
+    width: 330px;
+    padding: 30px;
+    font-size: 35px;
+    height: 80px;
+    border-bottom-left-radius: 10px;
+    border-top-left-radius: 10px;
+    font-style: normal;;
+    color: rgba(232, 205, 237, 0.989);
+    background-color: #64435d;
+}
+.anuncio h6{
+    display: flex;
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 15px;
+    color: rgba(146, 95, 157, 0.989);
+    margin-top: -5px;
+    width: 300px;
+}
+.anuncio h4{
+    font-family: "Alfa Slab One", serif;
+    font-size: 18px;
+    margin-top: -10px;
+    display: flex;
+    letter-spacing: 1px;
+    font-style: normal;;
+    color: rgba(99, 60, 107, 0.989);
+}
+.anuncio p{
+    display: flex;
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 15px;
+    height: 150px;
+    color: rgba(168, 109, 180, 0.989);
+    margin-top: -15px;
+    font-weight: 400;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+     -tw-border-opacity: 1;
+    --tw-bg-opacity: 1;
+    background-color: rgb(255 255 255 / var(--tw-bg-opacity));
+    border-color: rgb(209 213 219 / var(--tw-border-opacity));
+    border-width: 1px;
+    margin-top: .25rem;
+    padding: 20px 20px;
+    box-shadow:1px 2px 2px rgb(0, 0, 0, 0.15);
+    border-radius: 10px;
+    width: 97%;
+    height: 100px;
+}
+
+.descricao{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+   
+}
+.dsc{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 10px;
+}
+
+.card p{
+    font-family: "Josefin Sans", sans-serif;
+    color: #905683;
+    font-size: 15px;
+    margin-left: -300px;
+    text-transform: capitalize;
+    height: 20px;
+}
+.conteine{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    margin: 20px 20px 0px 20px;
+    background-color: #ffffff;
+    padding: 2%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.perfil img{
+    width: 152px;
+    height: 152px;
+}
+.descri{
+    font-family: "Alfa Slab One", serif;
+    width: 800px;
+    font-size: 17px;
+    color: rgba(136, 69, 125, 0.989);
+    letter-spacing: 3px;
+}

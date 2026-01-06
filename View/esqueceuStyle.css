@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Comfortaa:wght@300..700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+.conteiner{
+    background-color:  #f8e9f0;
+    border-radius: 16px;
+    display: flex;
+    width: 75%;
+    height: 80%;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    box-shadow: 2px 2px 5px 5px rgb(0,0,0,0.15);
+    flex-direction: row;
+}
+
+.conteint{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #9b6fb0;
+}
+
+.primeira-coluna{
+    width: 40%;
+    display: flex;
+}
+
+.primeira-coluna img{
+    width: 99%;
+    height: 484px;
+    border-top-left-radius: 16px;
+    border-bottom-left-radius: 16px;    
+}
+
+.segunda-coluna{
+    width: 60%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+
+}
+
+.icon-fechar{
+    display: flex;
+    margin-left: -450px;
+    margin-top: 40px;
+
+}
+.icon-fechar img{
+    width: 30px;
+    height: 30px;
+}
+
+.texto h1{
+    color: #9b6fb0;
+    letter-spacing: 2px;
+    font-family: "Alfa Slab One", serif;
+    font-weight: bold;
+    text-transform: capitalize;
+    text-shadow:  #322238;
+}
+
+.texto p{
+    color: #c293d8;
+    font-family: "Josefin Sans", sans-serif;
+    text-shadow:  #322238;
+    margin: -5px;
+}
+
+
+
+.campos{
+    height: 35px;
+    width: 340px;
+    margin: 4px;
+    border: none;
+    margin-right: 80px;
+    margin-top: 10px;
+    margin-left: 100px;
+    outline: none;
+    border-radius: 14px;
+    border-style: solid;
+    border-color: #d2b8df;
+    transition: background-color 0.5s;
+}
+
+.campos:hover{
+    background-color: #f0e5f3;
+}
+.botao{ 
+    margin-top: 10px;
+    border-radius: 30px;
+    background-color:  #f8e9f0;
+    border-color:#c38bde;
+    border: solid;
+    color: #c38bde;
+    font-weight: bold;
+    font-family: "Josefin Sans", sans-serif;
+    width: 180px;
+    height: 35px;
+    transition: background-color 0.5s;
+}
+
+.botao:hover{
+    background-color: #c38bde;
+    color:  #f8e9f0;
+}
+
+.resultado label{
+    color: #c293d8;
+    font-family: "Josefin Sans", sans-serif;
+    text-shadow:  #322238;
+    width: 150px;
+}
+
+.resultado input{
+    margin-left: 0px;
+    height: 30px;
+    width: 250px;
+}
+.resultado{
+    margin-left: 70px;
+    display: flex;
+    align-items: center;
+
+}

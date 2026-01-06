@@ -1,0 +1,34 @@
+.content-dois{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 20px;
+    width: 1200px;
+    margin-left: 50px;
+}
+.btns{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+
+}
+.conteiner h1{
+     align-self: center;
+    text-align: center;
+    color: #704F7F;
+    margin: 10px 0px 10px;
+    font-size: 25px;
+    font-family: "Alfa Slab One", serif;
+    width: 500px;
+}
+.btns button{
+    width: 100%;
+    padding: .5rem;
+    border-radius: 16px;
+    border: none;
+    background-color: #704F7F;
+    border-radius: .475rem;
+    border-width: 1px;
+    color: #eee;
+    font-family: "Josefin Sans", sans-serif;
+}

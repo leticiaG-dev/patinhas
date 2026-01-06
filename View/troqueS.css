@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Comfortaa:wght@300..700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+body{
+    display: flex;
+    background-color: rgb(88 16 102 / 62%);
+}
+.content{
+     background: #c996c9;
+    border-radius: 16px;
+    display: flex;
+    width: 800px;
+    height: 350px;
+    justify-content: center;
+    align-items: center;
+    left: 200px;
+    top: 100px;
+    position: relative;
+    box-shadow: 2px 2px 5px 5px rgb(0,0,0,0.15);
+    flex-direction: row;
+}
+.troque{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.troque input{
+    height: 35px;
+    width: 340px;
+    margin: 4px;
+    border: none;
+    margin-right: 80px;
+    margin-top: 10px;
+    margin-left: 100px;
+    outline: none;
+    border-radius: 14px;
+    border-style: none;
+    transition: background-color 0.5s;
+}
+.troque input:hover{
+     background-color: #e7d0ee;
+}
+.troque label{
+     color: #f8eef8;
+    letter-spacing: 2px;
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: bold;
+    text-transform: capitalize;
+    text-shadow:  #322238;
+}
+
+.troque button{
+      margin-top: 10px;
+    border-radius: 30px;
+    background-color:  #c996c9;;
+    border: solid;
+    color:#efe7ef;;
+    font-weight: bold;
+    font-family: "Josefin Sans", sans-serif;
+    width: 180px;
+    height: 35px;
+    transition: background-color 0.5s;
+}
+.pri{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pri h1{
+    width: 460px;
+    color: #6e4572cc;
+    margin-left: 20px;
+    letter-spacing: 2px;
+    margin-top: -40px;
+    font-size: 24px;
+    font-family: "Alfa Slab One", serif;
+    font-weight: bold;
+    text-transform: capitalize;
+    text-shadow:  #322238;
+}
+
+.troque button:hover{
+    background-color: #f5eef9;
+    color: #c996c9;
+    border-color:  #c996c9;
+
+}
+
+
+.seg img{
+    width: 300px;
+    margin-top: 4px;
+    height: 352px;
+    border-top-right-radius: 16px;
+    border-bottom-right-radius: 16px;    
+}
+
+
+.texto h1{
+    color: #9b6fb0;
+    letter-spacing: 2px;
+    font-family: "Alfa Slab One", serif;
+    font-weight: bold;
+    margin-top: 80px;
+    text-transform: capitalize;
+    text-shadow:  #322238;
+}
+.formulario{
+    margin-top: -10px;
+}
+.mensagem{
+    display: flex;
+}
+
+.mensagem b{
+    color: #653f68cc;
+    margin-left: 20px;
+    letter-spacing: 2px;
+    margin-top: -40px;
+    font-size: 30px;
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: bold;
+    text-transform: capitalize;
+    text-shadow:  #322238;
+}
